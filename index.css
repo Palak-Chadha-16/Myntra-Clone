@@ -1,0 +1,474 @@
+*{
+    margin: 0; 
+    padding: 0;
+    font-family: Assistant, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica', Arial,sans-serif;
+    box-sizing: border-box;
+}
+header{
+    display: flex;
+    height: 80px;
+    background-color: white;
+    justify-content: space-between;
+    align-items: center; 
+    border-bottom: 1px solid #b6b1b1;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    flex-wrap: wrap;
+    padding: 10px 20px;
+    height: auto;
+}
+
+.myntra_home{
+    height: 45px;
+}
+
+.logo_container{
+    margin-left: 4%;
+}
+
+.action_bar{
+    margin-right: 4%;
+}
+
+.nav_bar{
+    display: flex;
+    min-width: 500px;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+
+.nav_bar a{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: #282c3f;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    padding: 28px 0;
+    border-bottom: white;
+}
+
+.nav_bar a:hover{
+    border-bottom: 4px solid #f54e77;
+}
+
+.nav_bar a sup{
+    font-size: 10px;
+    color: #ff3f6c;
+}
+
+.search_bar{
+   height: 40px;
+   max-width: 450px;
+   width: 100%;
+   display: flex;
+   align-items: center;
+}
+
+.search_icon{
+  height: 20px;
+  padding: 10px;
+  box-sizing: content-box;
+  background-color: #f5f5f6;
+  color: #282c3f;
+  font-weight: 300;
+  border-radius: 4px 0 0 4px;
+}
+
+.search_input{
+    background-color: #f5f5f6;
+    color: #696e79;
+    flex-grow: 1;
+    height: 40px;
+    border: 0;
+    border-radius: 0 4px 4px 0 ;
+    transition:.3s;
+    .search_input:focus{
+    outline:none;
+    background:white;
+   }
+}
+
+.action_bar{
+    display: flex;
+    min-width: 200px;
+    justify-content: space-evenly;
+}
+
+.action_container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.banner_container{
+    margin: 40px 0;
+}
+
+.banner_image{
+    width: 100%;
+}
+
+.category_heading{
+    text-transform: uppercase;
+    color: #3e4152;
+    letter-spacing: .15em;
+    font-size: 1.8em;
+    margin: 50px 0 10px 30px;
+    max-height: 5em;
+    font-weight: 700;
+}
+
+.category_items{
+    width: 80%;
+    margin: 50px 10%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.sale_item{
+    width: 250px;
+}
+
+.footer_container{
+  padding: 30px 0px 40px 0px;
+  background: #FAFBFC;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.footer_column{
+    display: flex;
+    flex-direction: column;
+}
+
+.footer_column a{
+    color: #696b79;
+    font-size: 15px;
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+
+.footer_column h3{
+    font-size: 14px;
+    color: #282c3f;
+    margin-bottom: 25px;
+}
+
+.copyright{
+    color: #94969f;
+    text-align: end;
+    padding: 15px;
+}
+
+.items-container{
+    width: 80%;
+    margin-left: 10%;
+    /*bcoz its leaving 20 width above point on right only */
+    margin-top: 40px;
+
+}
+
+.item-container{
+    width:100%;
+    max-width:250px;
+    margin:auto;
+    /* margin: 10px;  all side margin of images
+    /*improvement*/
+    transition: all 0.3s ease;
+    cursor: pointer;
+    .item-container:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+   }
+}
+
+.item-image{
+    width: 100%;
+    /*improvement*/
+    transition: transform 0.4s ease;
+    .item-container:hover .item-image{
+    transform: scale(1.05);}
+
+}
+
+.rating{
+    /* copying directly from myntra by going developer tools and top left icon will select element u want */
+    font-size: 12px;
+    font-weight: 700;
+    display:inline-block;
+    background:white;
+    padding:4px 8px;
+    border-radius:15px;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+    margin-top:8px;
+}
+
+
+.companyName{
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-bottom: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap; /* copied from css similar way */
+}
+
+.item-name{
+    /* similar copy way */
+    color: #535766;
+    font-size: 14px;
+    line-height: 1;
+    margin-bottom: 0;
+    margin-top: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 400;
+    display: block;
+}
+
+.price{
+    margin-top: 10px; /* given by us to give gap product name and price */
+    font-size: 14px;
+    line-height: 15px;
+    color: #282c3f;
+    white-space: nowrap; /* similar copy way for below point also */
+
+}
+
+.current-price{
+    font-size: 14px;
+    font-weight: 700;
+    color: #282c3f;
+}
+
+.original-price{
+    text-decoration: line-through;
+    color: #7e818c;
+    font-weight: 400;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.discount{
+    color: #ff905a;
+    font-weight: 400;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.btn-add-bag{
+    background-color:#ff3f6c;
+    color:white;
+    border:none;
+    width:100%;
+    padding:10px;
+    border-radius:6px;
+    margin-top:10px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:0.3s;
+    .btn-add-bag:hover{
+      background:#e6335d;
+    }
+ }
+
+
+.bag-item-count{
+  background-color: #f16565;
+  white-space: nowrap;
+  text-align: center;
+  line-height: 18px;
+  padding: 0px 6px;
+  height: 18px;
+  position: relative;
+  border-radius: 50%;
+  font-size: 12px;
+  color: #fff;
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.action_container{
+    text-decoration: none;
+    position:relative;
+}
+
+a.action_container:link{
+    color: black;
+}
+
+.btn-add-bag.added{
+
+    .btn-add-bag.added{
+
+      background:#198754;
+      cursor:default;
+
+    }
+    .btn-add-bag.added:hover{
+
+       background:#157347;
+
+    }
+}
+
+.no-products{
+
+    width:100%;
+
+    text-align:center;
+
+    padding:80px;
+
+}
+
+.no-products h2{
+
+    color:#282c3f;
+
+    margin-bottom:10px;
+
+}
+
+.no-products p{
+
+    color:#666;
+
+}
+
+.sort-container{
+    width:80%;
+    margin:30px auto 0;
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:10px;
+}
+
+.sort-container label{
+    font-weight:600;
+}
+
+.sort-container select{
+    padding:8px 12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+.items-container{
+
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:25px;
+  width:90%;
+  margin:40px auto;
+
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    align-items:center;
+
+}
+
+.logo_container{
+    margin:10px 0;
+
+}
+
+.search_bar{
+    width:90%;
+    margin:15px 0;
+
+}
+
+.action_bar{
+    margin:20px 0;
+    width:100%;
+    justify-content:space-evenly;
+
+}
+
+.nav_bar{
+    width:100%;
+    gap:15px;
+    padding:10px 0;
+
+}
+
+.nav_bar a{
+    padding:10px 0;
+    font-size:13px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.category_heading{
+    font-size:22px;
+    text-align:center;
+    margin:30px 0;
+
+}
+
+.item-container{
+    max-width:100%;
+
+}
+
+.footer_container{
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    gap:30px;
+
+}
+
+.sort-container{
+    justify-content:center;
+
+}
+
+}
+
+/* Toast Notification */
+
+.toast{
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #282c3f;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s ease;
+    z-index: 9999;
+}
+
+.toast.show{
+    opacity: 1;
+    visibility: visible;
+}
